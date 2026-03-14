@@ -97,7 +97,7 @@ function App() {
         ) : (
           <>
             <div className="grid gap-6 w-full" style={{
-              gridTemplateColumns: 'repeat(auto-fill, minmax(250px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))',
             }}>
               {filteredPhotos.map((photo, index) => (
                 <PhotoCard
